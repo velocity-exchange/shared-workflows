@@ -8,10 +8,10 @@
 # everything else; narrowing that one line to a release-approver subset is a
 # one-line change and is worth doing.
 
-*	@0xahzam @ChewingGlass @jt-lumen @ChesterSim @csadminlc @noah-velocity-admin @jtadminlc
+*	@0xahzam @jt-lumen @ChesterSim @csadminlc @jtadminlc
 
-/.github/workflows/publish-image.yml	@0xahzam @ChewingGlass @jt-lumen @ChesterSim @csadminlc @noah-velocity-admin @jtadminlc
+/.github/workflows/publish-image.yml	@0xahzam @jt-lumen @ChesterSim @csadminlc @jtadminlc
 
 # The dependency gate inspects the pull request that is changing it, so its
 # parser deliberately lives outside the repos it gates.
-/dependency-gate/	@0xahzam @ChewingGlass @jt-lumen @ChesterSim @csadminlc @noah-velocity-admin
+/dependency-gate/	@0xahzam @jt-lumen @ChesterSim @csadminlc
